@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/xml_backup_rules.xml.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.whitecloud.SwitchWizard.app-release-54:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.whitecloud.SwitchWizard.app-main-55:/mipmap-xxxhdpi/ic_launcher.png"
+    }
+]
